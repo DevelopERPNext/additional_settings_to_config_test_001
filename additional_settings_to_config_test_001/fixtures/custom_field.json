@@ -1,0 +1,20 @@
+[
+  {
+    "doctype": "Custom Field",
+    "dt": "ToDo",
+    "module": "Additional Settings To Config Test 001",
+    "name": "to_do_test_a_001",
+    "fieldname": "to_do_test_a_001",
+    "fieldtype": "Select",
+    "label": "TO DO Priority",
+    "insert_after": "priority",
+    "options": "\nمهم جداً\nمهم",
+    "fetch_from": "",
+    "fetch_if_empty": 0,
+    "in_list_view": 1,
+    "reqd": 0,
+    "read_only": 0,
+    "hidden": 0,
+    "sync_on_migrate": 1
+  }
+]

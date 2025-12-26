@@ -4,4 +4,4 @@ bench new-app additional_settings_to_config_test_001
 
 #### License
 
-mit
+mit"# additional_settings_to_config_test_001" 

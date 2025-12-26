@@ -242,3 +242,61 @@ app_license = "mit"
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 
+
+
+
+
+
+
+
+
+# ================================  Adding =====================================
+
+
+# Additional Settings To Config Test 001
+
+# additional_settings_to_config_test_001
+
+
+# app_include_css = "/assets/additional_settings_to_config_test_001/css/font_style.css"
+
+
+# override_doctype_class = {
+#     "Work Order": "additional_settings_to_config_test_001.overrides.work_order.CustomWorkOrder",
+# }
+
+
+doc_events = {
+    "Sales Invoice": {
+        "validate": [
+            "additional_settings_to_config_test_001.additional_settings_to_config_test_001.additional_settings_to_config.create_print_msg",
+        ],
+        # "on_submit": [
+        #     # "additional_settings_to_config_test_001.additional_settings_to_config_test_001.additional_settings_to_config.create_print_msg",
+        # ],
+        # "before_insert": [
+        #     "additional_settings_to_config_test_001.additional_settings_to_config_test_001.additional_settings_to_config.auto_assign_naming_series_for_sales_invoices",
+        # ],
+        # # "before_save": [
+        # #     "additional_settings_to_config_test_001.additional_settings_to_config_test_001.additional_settings_to_config.auto_assign_naming_series_for_sales_invoices",
+        # # ],
+    },
+}
+
+
+doctype_js = {
+    "Sales Invoice": "public/js/additional_settings_to_config.js",
+    "Sales Order": "public/js/additional_settings_to_config.js",
+    "Delivery Note": "public/js/payment_entry_js.js",
+}
+
+
+doctype_list_js = {
+    "Sales Invoice": "public/js/padditional_settings_to_config.js",
+}
+
+fixtures = [{"dt": "Custom Field", "filters": [["module", "=", "Additional Settings To Config Test 001"]]}]
+
+
+
+
