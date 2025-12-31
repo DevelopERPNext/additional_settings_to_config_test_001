@@ -287,15 +287,43 @@ doc_events = {
 doctype_js = {
     "Sales Invoice": "public/js/additional_settings_to_config.js",
     "Sales Order": "public/js/additional_settings_to_config.js",
-    "Delivery Note": "public/js/payment_entry_js.js",
+    "Delivery Note": "public/js/additional_settings_to_config.js",
+    "Stock Entry": "public/js/additional_settings_to_config.js",
 }
 
 
 doctype_list_js = {
-    "Sales Invoice": "public/js/padditional_settings_to_config.js",
+    "Sales Invoice": "public/js/additional_settings_to_config.js",
+    "Stock Entry": "public/js/additional_settings_to_config.js",
 }
 
 fixtures = [{"dt": "Custom Field", "filters": [["module", "=", "Additional Settings To Config Test 001"]]}]
+
+
+# ---------------------------------
+
+
+doctype_js.update({
+    "Customer": "public/js/customer.js",
+})
+
+
+doc_events.update({
+    "Customer": {
+        "validate": [
+            "additional_settings_to_config_test_001.additional_settings_to_config_test_001.customer_hooks.validate_customer",
+        ],
+    },
+})
+
+
+doc_events.update({
+    "Address": {
+        "autoname": [
+            "additional_settings_to_config_test_001.additional_settings_to_config_test_001.address_hooks.autoname_address",
+        ],
+    }
+})
 
 
 
